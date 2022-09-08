@@ -12,6 +12,6 @@
 ### 10/11 ~ 10/14
 
 # 3. 📖기타 자료
-- [팀 컨벤션]()
+- [팀 컨벤션](https://github.com/FinalProject-AIPARK/JenaPark-BE/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [기술 이슈]()
 - [코드리뷰 가이드]()
