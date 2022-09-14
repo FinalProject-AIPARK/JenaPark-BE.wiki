@@ -7,6 +7,7 @@
 
 ### 09/12~ 09/17
 - [09.13](https://github.com/FinalProject-AIPARK/JenaPark-BE/wiki/09.13)
+- [09.14](https://github.com/FinalProject-AIPARK/JenaPark-BE/wiki/09.14)
 ### 09/19~ 09/24
 ### 09/26~ 09/09
 ### 10/03 ~ 10/07
