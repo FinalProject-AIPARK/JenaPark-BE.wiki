@@ -1,1 +1,49 @@
-Welcome to the JenaPark-BE wiki!
+
+# 기업연계형 파이널 프로젝트
+
+### 설명
+
+설명을 적어주세요..
+
+<br>
+
+프로젝트 명 - **JenaPark**
+
+프로젝트 기간 - `2022.09.06 - 2022.10.14`
+
+프로젝트 팀원 👪
+
+- **UIUX**
+  - 김유찬, 김동관, 이승현
+- **FE**
+  - 김민구, 김수현, 김채욱, 신재일
+- **BE**
+  - 김윤겸(yoongyum), 이창희(), 강소영()
+
+## Env
+
+### FE
+`React`, `Redux`, `Vite`, `TypeScript`
+
+### BE
+`Java11`, `Python3`, `JPA`, `Spring Security`, `JWT`, `Redis`
+
+### CI/CD
+`Jenkins`, `Docker`
+
+
+## Devops
+
+`EC2`, `S3 Bucket`, `AWS Certification Manager`, `CloudFront`, `ELB(Application Load Balancer)`, `RDS`, `Route53`
+
+![image](https://user-images.githubusercontent.com/72365815/195251298-5ae27df9-fb05-4717-9539-fe9dcbb403c3.png)
+
+![image](https://user-images.githubusercontent.com/72365815/195251608-e642b172-0cb2-4532-8f92-630092b88707.png)
+
+## DB Diagram
+![image](https://user-images.githubusercontent.com/72365815/195251816-4f673977-1e3a-4ecc-b0b5-da4040172b80.png)
+
+
+## API 명세서
+
+## Result
