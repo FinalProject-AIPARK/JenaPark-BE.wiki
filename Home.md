@@ -29,7 +29,7 @@
 ### BE
 `Java11`, `Python3`, `JPA`, `Spring Security`, `JWT`, `Redis`
 
-### CI/CD
+#### CI/CD
 `Jenkins`, `Docker`
 
 
