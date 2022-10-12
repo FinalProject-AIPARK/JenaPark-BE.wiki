@@ -3,15 +3,19 @@
 
 ### Description
 
-설명을 적어주세요..
+```
+간단한 설명
+```
 
 <br>
 
-프로젝트 명 - **JenaPark**
+> 프로젝트 명 <br>
+**JenaPark**
 
-프로젝트 기간 - `2022.09.06 - 2022.10.14`
+> 프로젝트 기간 <br>
+`2022.09.06 - 2022.10.14`
 
-프로젝트 팀원 👪
+> 프로젝트 팀원 👪
 
 - **UIUX**
   - 김유찬, 김동관, 이승현
@@ -22,20 +26,25 @@
 
 ## Env
 
-### FE - [Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
+> ### FE - [Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
 `React`, `Redux`, `Vite`, `TypeScript` <br><br>
 
 
-### BE
-`Java11`, `Python3`, `JPA`, `Spring Security`, `JWT`, `Redis`
+> ### BE
+`Java11`, `JPA`, `Spring Security`, `JWT`, `Redis`, `MySQL` <br>
+
+`Python3`, `gTTS`, `boto3`, `moviepy`, `scipy`, `numpy`
+
+#### Server
+`EC2`, `S3 Bucket`, `AWS Certification Manager`, `CloudFront`, `ELB(Application Load Balancer)`, `RDS`, `Route53`
 
 #### CI/CD
 `Jenkins`, `Docker`
 
+> ### ETC
+`git`, `Discord`, `Slack`
 
 ## Devops
-
-`EC2`, `S3 Bucket`, `AWS Certification Manager`, `CloudFront`, `ELB(Application Load Balancer)`, `RDS`, `Route53`
 
 ![image](https://user-images.githubusercontent.com/72365815/195251298-5ae27df9-fb05-4717-9539-fe9dcbb403c3.png)
 
