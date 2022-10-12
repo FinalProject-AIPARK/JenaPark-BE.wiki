@@ -35,9 +35,12 @@
 
 
 > ### BE
-`Java11`, `Spring Data JPA`, `Spring Security`, `JWT`, `Redis`, `MySQL`, `Swagger` <br>
+`Java11`, `Spring Data JPA`, `Spring Security`, `JWT`, `Redis`, `MySQL`, `Swagger`, `OAuth2` <br>
 
 `Python3`, `gTTS`, `boto3`, `moviepy`, `scipy`, `numpy`
+
+#### OpenAPI
+`Google Login`, `Kakao Login`
 
 #### Server
 `EC2`, `S3 Bucket`, `AWS Certification Manager`, `CloudFront`, `ELB(Application Load Balancer)`, `RDS`, `Route53`
