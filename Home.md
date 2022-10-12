@@ -1,7 +1,7 @@
 
 # 기업연계형 파이널 프로젝트
 
-### 설명
+### Description
 
 설명을 적어주세요..
 
@@ -50,17 +50,17 @@ Redis 컨테이너는 RefreshToken을 저장하는 용도로 사용, 또한 로�
 ## DB Diagram
 ![image](https://user-images.githubusercontent.com/72365815/195251816-4f673977-1e3a-4ecc-b0b5-da4040172b80.png)
 
-## 소통
+## Communication
 
 Discord를 주로 사용하여 UIUX/FE/BE 팀원들과 실시간으로 소통을 원활하게 이루었습니다.
 ![discord](https://user-images.githubusercontent.com/72365815/195279364-c76403a8-cbb9-48df-9952-8377b68aba41.png)
 
 
-## 역할
+## Role
 
-김윤겸
+이창희 (전체 팀장)
 
-이창희
+김윤겸 (BE 팀장)
 
 강소영
 
