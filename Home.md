@@ -49,7 +49,7 @@
 `Jenkins`, `Docker`
 
 > ### ETC
-`git`, `Discord`, `Slack`
+`git`, `Discord`, `Slack`, `Post Man`, `Docker DeskTop`
 
 ## Devops
 
