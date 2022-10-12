@@ -41,6 +41,8 @@
 
 두개의 EC2를 사용, 하나는 CICD용 젠킨스 서버, 다른 하나는 API Server 
 
+Redis 컨테이너는 RefreshToken을 저장하는 용도로 사용, 또한 로그아웃시 해당 AccessToken을 블랙리스트로 추가해서 접근을 제어
+
 파이썬 컨테이너를 따로 생성하지 않고, Spring 서버에서 파이썬 스크립트를 사용하여 음성파일과, 영상파일을 생성한뒤 S3에 저장하도록 구현
 
 ![image](https://user-images.githubusercontent.com/72365815/195251608-e642b172-0cb2-4532-8f92-630092b88707.png)
