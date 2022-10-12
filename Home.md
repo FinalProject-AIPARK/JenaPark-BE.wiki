@@ -18,12 +18,13 @@
 - **FE**
   - 김민구, 김수현, 김채욱, 신재일
 - **BE**
-  - 김윤겸(@yoongyum), 이창희(), 강소영()
+  - 김윤겸([@yoongyum](https://github.com/yoongyum)), 이창희([@WindowH22](https://github.com/WindowH22)), 강소영([@soyoungkangme](https://github.com/soyoungkangme))
 
 ## Env
 
 ### FE
-`React`, `Redux`, `Vite`, `TypeScript`
+`React`, `Redux`, `Vite`, `TypeScript` <br><br>
+[FrontEnd Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
 
 ### BE
 `Java11`, `Python3`, `JPA`, `Spring Security`, `JWT`, `Redis`
@@ -43,6 +44,16 @@
 ## DB Diagram
 ![image](https://user-images.githubusercontent.com/72365815/195251816-4f673977-1e3a-4ecc-b0b5-da4040172b80.png)
 
+
+## 역할
+
+김윤겸
+
+이창희
+
+강소영
+
+<br>
 
 ## API 명세서
 
