@@ -61,7 +61,10 @@ Redis 컨테이너는 RefreshToken을 저장하는 용도로 사용, 또한 로�
 
 파이썬 컨테이너를 따로 생성하지 않고, Spring 서버에서 파이썬 스크립트를 사용하여 음성파일과, 영상파일을 생성한뒤 S3에 저장하도록 구현
 
-![image](https://user-images.githubusercontent.com/72365815/195251608-e642b172-0cb2-4532-8f92-630092b88707.png)
+![alb2](https://user-images.githubusercontent.com/72365815/195304987-6f399abd-ed8d-4556-b7cb-f89893587f16.png)
+
+![s33](https://user-images.githubusercontent.com/72365815/195304591-16e3dea7-7ffa-4e9b-a527-6233537a10c9.png)
+
 
 ## DB Diagram
 ![image](https://user-images.githubusercontent.com/72365815/195251816-4f673977-1e3a-4ecc-b0b5-da4040172b80.png)
