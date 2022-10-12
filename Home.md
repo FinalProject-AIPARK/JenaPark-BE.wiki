@@ -39,6 +39,8 @@
 
 ![image](https://user-images.githubusercontent.com/72365815/195251298-5ae27df9-fb05-4717-9539-fe9dcbb403c3.png)
 
+파이썬 컨테이너를 따로 생성하지 않고, Spring 서버에서 파이썬 스크립트를 사용하여 음성파일과, 영상파일을 생성한뒤 S3에 저장하도록 구현
+
 ![image](https://user-images.githubusercontent.com/72365815/195251608-e642b172-0cb2-4532-8f92-630092b88707.png)
 
 ## DB Diagram
