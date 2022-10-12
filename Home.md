@@ -22,9 +22,9 @@
 
 ## Env
 
-### FE
+### FE - [Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
 `React`, `Redux`, `Vite`, `TypeScript` <br><br>
-[FrontEnd Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
+
 
 ### BE
 `Java11`, `Python3`, `JPA`, `Spring Security`, `JWT`, `Redis`
