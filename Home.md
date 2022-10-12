@@ -24,6 +24,10 @@
 - **BE**
   - 김윤겸([@yoongyum](https://github.com/yoongyum)), 이창희([@WindowH22](https://github.com/WindowH22)), 강소영([@soyoungkangme](https://github.com/soyoungkangme))
 
+> URL
+- Client : -
+- API Server : https://api.fafago.link/
+
 ## Env
 
 > ### FE - [Repo](https://github.com/FinalProject-AIPARK/JenaPark-FE)
@@ -31,7 +35,7 @@
 
 
 > ### BE
-`Java11`, `JPA`, `Spring Security`, `JWT`, `Redis`, `MySQL` <br>
+`Java11`, `Spring Data JPA`, `Spring Security`, `JWT`, `Redis`, `MySQL`, `Swagger` <br>
 
 `Python3`, `gTTS`, `boto3`, `moviepy`, `scipy`, `numpy`
 
