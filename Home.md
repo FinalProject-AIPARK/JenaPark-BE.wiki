@@ -55,16 +55,21 @@
 
 ![image](https://user-images.githubusercontent.com/72365815/195251298-5ae27df9-fb05-4717-9539-fe9dcbb403c3.png)
 
-두개의 EC2를 사용, 하나는 CICD용 젠킨스 서버, 다른 하나는 API Server 
+- 두개의 EC2를 사용, 하나는 CICD용 젠킨스 서버, 다른 하나는 API Server 
 
-Redis 컨테이너는 RefreshToken을 저장하는 용도로 사용, 또한 로그아웃시 해당 AccessToken을 블랙리스트로 추가해서 접근을 제어
+- Redis 컨테이너는 동시접근을 제어하기위해 AccessToken과 토튼 재발급을 위한 RefreshToken을 저장하는 용도로 사용, <br>
+또한 로그아웃 시 해당 AccessToken을 블랙리스트로 추가해서 접근을 제어
 
-파이썬 컨테이너를 따로 생성하지 않고, Spring 서버에서 파이썬 스크립트를 사용하여 음성파일과, 영상파일을 생성한뒤 S3에 저장하도록 구현
+- 파이썬 컨테이너를 따로 생성하지 않고, Spring 서버에서 파이썬 스크립트를 사용하여 음성파일과, 영상파일을 생성한뒤 S3에 저장하도록 구현 <br>
+Async를 사용하여, 음성생성과 영상생성 로직을 비동기 처리
+
 
 ![alb2](https://user-images.githubusercontent.com/72365815/195304987-6f399abd-ed8d-4556-b7cb-f89893587f16.png)
+- ACM을 사용하여 SSL인증서 발급 후, ALB에 세팅
+- Client에서 HTTPS로 요청하는 것을 ALB의 Listener가 가로챈 후 API Server로 요청을 우회시켜줌
 
 ![s33](https://user-images.githubusercontent.com/72365815/195304591-16e3dea7-7ffa-4e9b-a527-6233537a10c9.png)
-
+- CloudFront를 S3에 연결 후, Client는 CloudFront를 통해서 S3의 미디어데이터를 다운받음
 
 ## DB Diagram
 ![image](https://user-images.githubusercontent.com/72365815/195251816-4f673977-1e3a-4ecc-b0b5-da4040172b80.png)
