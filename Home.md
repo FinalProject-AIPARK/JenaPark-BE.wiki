@@ -72,7 +72,7 @@ Redis 컨테이너는 RefreshToken을 저장하는 용도로 사용, 또한 로�
 ## Communication
 
 Discord를 주로 사용하여 UIUX/FE/BE 팀원들과 실시간으로 소통을 원활하게 이루었습니다.
-![discord](https://user-images.githubusercontent.com/72365815/195279364-c76403a8-cbb9-48df-9952-8377b68aba41.png)
+![image](https://user-images.githubusercontent.com/72365815/195583261-bafc3c4d-85d7-4882-bf23-409a89b17e3b.png)
 
 
 ## Role
